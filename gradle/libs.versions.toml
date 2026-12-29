@@ -3,7 +3,7 @@
     mod                             = "1.0.0"
 
 # Dependencies
-    geckolib                        = "5.5.6"
+    geckolib                        = "5.5.7"
 
 # Common
     minecraft-range                 = "[26.3,)"
